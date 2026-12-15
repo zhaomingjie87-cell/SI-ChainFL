@@ -1,0 +1,6 @@
+# Versions of the local reference environment (Python 3.11); other recent versions should also work.
+torch>=2.0
+torchvision>=0.15
+numpy>=1.24
+pandas>=2.0
+matplotlib>=3.7

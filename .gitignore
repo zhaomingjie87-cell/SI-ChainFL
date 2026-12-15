@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+results/
+rare_event_artifacts/
+checkpoints/
+logs/
+*.log
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# HSR-105 data are confidential and not distributed
+data/ChengduEast_*
+data/README_HSR_weather_and_adjacency.md
