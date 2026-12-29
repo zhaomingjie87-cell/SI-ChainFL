@@ -1,0 +1,9 @@
+{
+  "variant": "B0",
+  "description": "control = original SI-ChainFL (TaskGate): broadcast to all only when rho == 0, else to admitted clients",
+  "root_trust_beta": 1.0,
+  "task_gate_enabled": true,
+  "gate_renorm_power": 0.0,
+  "lambda_gate": 0.5,
+  "broadcast": "admitted"
+}

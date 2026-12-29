@@ -1,0 +1,8 @@
+{
+  "variant": "V4",
+  "description": "Decoupled gate utility: U_gate = 0.9 U_all + 0.1 U_rare in the final TaskGate only; Shapley / committee unchanged",
+  "root_trust_beta": 1.0,
+  "task_gate_enabled": true,
+  "gate_renorm_power": 0.0,
+  "lambda_gate": 0.1
+}

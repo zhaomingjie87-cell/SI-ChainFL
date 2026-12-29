@@ -1,0 +1,8 @@
+{
+  "variant": "V3",
+  "description": "TaskGate with full renormalisation: omega_i = alpha_i 1[g_i>0] / S when S > eps",
+  "root_trust_beta": 1.0,
+  "task_gate_enabled": true,
+  "gate_renorm_power": 1.0,
+  "lambda_gate": 0.5
+}

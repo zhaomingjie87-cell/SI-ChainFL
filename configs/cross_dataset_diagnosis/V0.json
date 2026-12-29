@@ -1,0 +1,8 @@
+{
+  "variant": "V0",
+  "description": "Original SI-ChainFL (TaskGate): original root trust, hard task gate, no renormalisation, lambda_gate = lambda_rare",
+  "root_trust_beta": 1.0,
+  "task_gate_enabled": true,
+  "gate_renorm_power": 0.0,
+  "lambda_gate": 0.5
+}

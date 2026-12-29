@@ -1,0 +1,42 @@
+{
+ "variant": "S_K1",
+ "display": "P5 kappa 1",
+ "root_trust_beta": 1.0,
+ "task_gate_enabled": true,
+ "gate_renorm_power": 0.0,
+ "lambda_gate": 0.1,
+ "broadcast": "all",
+ "guard": "mae_rare",
+ "candidates": [
+  [
+   "A",
+   1.0,
+   0.5
+  ],
+  [
+   "B",
+   1.0,
+   0.1
+  ],
+  [
+   "C",
+   0.5,
+   0.5
+  ],
+  [
+   "D",
+   0.5,
+   0.1
+  ]
+ ],
+ "detector_cand": false,
+ "step_sizes": [
+  1.0,
+  0.5,
+  0.25
+ ],
+ "norm_ref": "clip",
+ "kappa_norm": 1.0,
+ "delta_rare": 0.02,
+ "shadow_guard": false
+}

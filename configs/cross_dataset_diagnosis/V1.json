@@ -1,0 +1,8 @@
+{
+  "variant": "V1",
+  "description": "Without root trust: trust factor = 1 for valid updates (invalid / non-finite updates still rejected)",
+  "root_trust_beta": 0.0,
+  "task_gate_enabled": true,
+  "gate_renorm_power": 0.0,
+  "lambda_gate": 0.5
+}

@@ -1,0 +1,25 @@
+{
+ "variant": "V0S",
+ "display": "V0 shadow-guard replay",
+ "root_trust_beta": 1.0,
+ "task_gate_enabled": true,
+ "gate_renorm_power": 0.0,
+ "lambda_gate": 0.5,
+ "broadcast": "admitted",
+ "guard": "none",
+ "candidates": [
+  [
+   "A",
+   1.0,
+   0.5
+  ]
+ ],
+ "detector_cand": false,
+ "step_sizes": [
+  1.0
+ ],
+ "norm_ref": "clip",
+ "kappa_norm": 2.0,
+ "delta_rare": 0.02,
+ "shadow_guard": true
+}

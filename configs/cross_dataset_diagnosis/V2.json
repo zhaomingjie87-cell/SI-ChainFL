@@ -1,0 +1,8 @@
+{
+  "variant": "V2",
+  "description": "Without TaskGate: omega_i = alpha_i (gains still computed and logged; diagnostic only)",
+  "root_trust_beta": 1.0,
+  "task_gate_enabled": false,
+  "gate_renorm_power": 0.0,
+  "lambda_gate": 0.5
+}

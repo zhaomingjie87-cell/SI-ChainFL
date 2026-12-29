@@ -1,0 +1,9 @@
+{
+  "variant": "B1",
+  "description": "broadcast the new global model to ALL clients every round; everything else original (core trust path)",
+  "root_trust_beta": 1.0,
+  "task_gate_enabled": true,
+  "gate_renorm_power": 0.0,
+  "lambda_gate": 0.5,
+  "broadcast": "all"
+}

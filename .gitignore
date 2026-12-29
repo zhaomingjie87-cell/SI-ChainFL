@@ -1,7 +1,7 @@
 __pycache__/
 *.py[cod]
 results/
-rare_event_artifacts/
+rare_event_artifacts*/
 checkpoints/
 logs/
 *.log

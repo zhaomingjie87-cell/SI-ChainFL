@@ -1,0 +1,8 @@
+{
+  "variant": "V5",
+  "description": "Soft root trust: trust = (1 - beta) + beta max(0, cos)^gamma_T, beta = 0.5",
+  "root_trust_beta": 0.5,
+  "task_gate_enabled": true,
+  "gate_renorm_power": 0.0,
+  "lambda_gate": 0.5
+}
