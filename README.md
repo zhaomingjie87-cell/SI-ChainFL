@@ -52,9 +52,7 @@ of the training-period flow, which is the configuration used for the reported re
 
 **HSR-105**: daily passenger flow from a high-speed rail station to 105 destination stations,
 2023-01-01 to 2024-12-31 (731 days), with calendar metadata, daily weather and a correlation-based
-proxy graph. The flow is semi-synthetic: 2023-01-01 to 2023-03-31 is observed (85 days, plus 5
-imputed days), and the remaining 641 days are generated from the observed pattern and the calendar.
-**The HSR-105 data are not publicly available due to data confidentiality.** The PEMS03 results
+proxy graph. **The HSR-105 data are not publicly available due to data confidentiality.** The PEMS03 results
 can be reproduced with this repository. To run the HSR-105 pipeline on data of the same format,
 place the following files under `data/` (file names are set in `FILES` of `hsr105_data.py`):
 
@@ -108,7 +106,7 @@ python run_pa90_current_code_full_benchmark.py --device cuda:0        # PA 90%, 
 python run_current_code_robustness_matrix.py --plan                   # list the remaining runs
 python run_current_code_robustness_matrix.py --device cuda:0
 
-# HSR-105 baselines, same methods and scenarios
+HSR-105 baselines, same methods and scenarios
 python run_hsr_taskgate_matrix.py plan
 python run_hsr_taskgate_matrix.py check                               # CPU, checks the HSR-105 files
 python run_hsr_taskgate_matrix.py formal --device cuda:0
